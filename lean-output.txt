@@ -1,0 +1,3 @@
+'Puzzle22.at_most_22' depends on axioms: [propext]
+'Puzzle22.at_most_22_b' depends on axioms: [propext]
+'Puzzle22.broken_fails' depends on axioms: [propext]

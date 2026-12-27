@@ -1,0 +1,30 @@
+witness A (Gemini's listing)
+   1  R2 = R0 + R1 = 8
+   2  R3 = R0 * R2 = 24
+   3  R4 = R3 + R2 = 32
+   4  R5 = R4 * R4 = 1024
+   5  R3 = R5 - R3 = 1000
+   6  R5 = R5 * R2 = 8192
+   7  R5 = R5 * R5 = 67108864
+   8  R5 = R5 * R2 = 536870912
+   9  R5 = R5 * R5 = 288230376151711744
+  10  R2 = R1 - R0 = 2
+  11  R5 = R5 + R2 = 288230376151711746   TARGET
+  12  R5 = R5 - R0 = 288230376151711743   TARGET
+  13  R0 = R1 + R2 = 7
+  14  R4 = R4 + R0 = 39
+  15  R2 = R3 * R3 = 1000000
+  16  R5 = R2 * R3 = 1000000000
+  17  R2 = R2 * R2 = 1000000000000
+  18  R5 = R5 + R0 = 1000000007   TARGET
+  19  R3 = R5 + R1 = 1000000012   TARGET
+  20  R5 = R5 + R5 = 2000000014   TARGET
+  21  R2 = R2 + R4 = 1000000000039   TARGET
+  22  R2 = R2 + R1 = 1000000000044   TARGET
+  -> PASS 22 instructions, all 7 targets, largest value 288230376151711746
+witness B (GPT's listing)
+  -> PASS 22 instructions, all 7 targets, largest value 288230376151711746
+known 23 (control)
+  -> PASS 23 instructions, all 7 targets, largest value 288230376151711746
+broken copies (one operation changed): 66, of them failing: 66
+ALL AS EXPECTED

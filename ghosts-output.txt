@@ -1,0 +1,7 @@
+1000000007     prime: True  factors: 1000000007                                    nearest round number: 10^9 +7
+1000000012     prime: False factors: 2 * 2 * 11 * 47 * 79 * 6121                   nearest round number: 10^9 +12
+2000000014     prime: False factors: 2 * 1000000007                                nearest round number: 2*10^9 +14
+1000000000039  prime: True  factors: 1000000000039                                 nearest round number: 10^12 +39
+1000000000044  prime: False factors: 2 * 2 * 3 * 3 * 3701 * 7505479                nearest round number: 10^12 +44
+2^58-1         prime: False factors: 3 * 59 * 233 * 1103 * 2089 * 3033169          nearest round number: 2^58 -1
+2^58+2         prime: False factors: 2 * 3 * 3 * 571 * 174763 * 160465489          nearest round number: 2^58 +2
